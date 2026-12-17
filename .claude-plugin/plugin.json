@@ -1,0 +1,7 @@
+{
+  "name": "backend-performance-analyzer",
+  "version": "1.0.1",
+  "description": "Agentic backend performance engineering for Node.js / NestJS / TypeORM / PostgreSQL / Redis services. Full performance audits, single-endpoint deep dives, Git-diff regression reviews and before/after validation. Read-only by default, evidence-graded findings, works without a database; QA PostgreSQL via MCP is optional and guarded.",
+  "author": { "name": "Tekdi Technologies" },
+  "keywords": ["performance", "nestjs", "typeorm", "postgresql", "redis", "n+1", "indexing", "caching", "code-review"]
+}

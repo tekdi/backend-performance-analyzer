@@ -1,0 +1,17 @@
+{
+  "description": "backend-performance-analyzer: in sessions where the performance-analyzer skill was invoked (or with PERF_ANALYZER_GUARD=on), block non-read-only SQL on database MCP tools",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/sql_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
